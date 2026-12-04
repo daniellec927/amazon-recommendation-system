@@ -1,5 +1,7 @@
 # Amazon Recommendation System
 
+> Case study from the MIT IDSS Data Science & Machine Learning program.
+
 A product recommendation system built on the **Amazon product-reviews dataset** (electronics
 ratings). The project builds and compares four recommendation approaches and evaluates them
 on ranking quality and rating-prediction accuracy.
